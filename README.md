@@ -1,16 +1,13 @@
-## Hi there 👋
+# Fleming Fredy Silva
 
-<!--
-**fleming-fredy-silva/fleming-fredy-silva** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final-year Computer Systems student at Riga Technical University (graduating Feb 2027) and intern at Emotsy, where I contribute to new features and fixes on a production PHP/Laravel application.
 
-Here are some ideas to get you started:
+My strongest work is in Python and backend development, with applied AI project experience in document processing.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Stack:** Python · PHP/Laravel · SQL · Node.js/Express · Git/GitHub · Linux
+
+**Featured work**
+- **OCR-to-LLM invoice pipeline** — research project extracting structured data from 600 invoices; optimised architecture reached 5.7× throughput (82.4% less processing time) at F1 0.939.
+- **Quick-Calc** — Python calculator with pytest unit and integration tests.
+
+📍 Riga, Latvia · [LinkedIn](https://www.linkedin.com/in/fleming-fredy-silva)
